@@ -1,2 +1,11 @@
-# app.teste-gabi
-App para academia, onde pode criar treinos para alunos 
+App
+├── Login
+├── Cadastro
+├── Área do Personal
+│   ├── Cadastrar aluno
+│   ├── Criar treino
+│   └── Relatórios
+└── Área do Aluno
+    ├── Meus treinos
+    ├── Evolução
+    └── Perfil
